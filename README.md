@@ -9,101 +9,35 @@
   <img alt="Focus: AI Agent" src="assets/contact-Focus.svg">
 </p>
 
-**서정현**입니다. AI 서비스를 만들 때는 ‘이 답을 믿을 근거가 있을까?’, ‘사용자가 작업 도중에 멈추고 싶으면 어떻게 할까?’ 같은 질문에서 출발합니다.
+AI 에이전트를 개발하는 **서정현**입니다. 답변에 인용한 근거가 맞는지, 자동 평가가 놓친 오류는 무엇인지 확인합니다. 사용자가 실행 중인 작업을 멈추거나 검토 후 이어갈 수 있는 기능도 만듭니다.
 
-AI Human 7기(2026.06–2026.11)를 수료했고, 아래 세 프로젝트는 과정의 팀 프로젝트입니다.
+## 🗂️ 대표 팀 프로젝트
 
-## 🗂️ 세 프로젝트에서 맡은 일
+AI Human 7기(2026.06–2026.11)에서 팀으로 만든 서비스와 제가 맡은 기능입니다.
 
-| 프로젝트 | 해결하는 문제 · 개인 기여 · 확인할 곳 |
+| 프로젝트 | 제가 해결한 문제 |
 | :-- | :-- |
-| [**CreditPulse**](https://github.com/SJeongHyeon/credit-pulse) | 사업보고서에서 근거를 찾아 기업여신 심사 초안을 만들고 사람 승인 후 저장합니다. LangGraph 흐름, 인용 검증, 승인 처리와 검색 평가를 맡았습니다.<br>심사역의 승인을 기다리는 동안 **에이전트 상태를 저장해 승인 뒤 이어서 실행**하도록 구현했습니다. [기여 근거](https://github.com/SJeongHyeon/credit-pulse/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/demo/creditpulse_demo.mp4) |
-| [**말해봄 Mk.2**](https://github.com/SJeongHyeon/malhaebom-mk2) | 한국어 면접 답변을 분석하고 코칭합니다. 모델·프롬프트 평가 도구, 관측, 테스트와 화면에 기여했습니다.<br>**코칭 응답이 정해진 형식을 지키는지 검사하는 평가 도구**를 만들었습니다. 응답이 중간에 잘린 경우를 분류하고, 자동 판정이 어긋난 사례를 사람이 검토할 양식을 추가했습니다. [기여 근거](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/CONTRIBUTIONS.md) |
-| [**보이스가드**](https://github.com/SJeongHyeon/voiceguard) | 통화 녹음에서 보이스피싱 의심 구간을 알려줍니다. FastAPI 백엔드, 비동기 작업과 모델 연동을 맡았습니다.<br>FastAPI에서 **분석 상태를 조회하고 실행 중인 작업을 취소**할 수 있도록 API를 분석 작업에 연결했습니다. 임시 음성 데이터 정리도 맡았습니다. [기여 근거](https://github.com/SJeongHyeon/voiceguard/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/demo/voiceguard_demo.mp4) |
+| [**CreditPulse**](https://github.com/SJeongHyeon/credit-pulse) | 기업여신 심사 초안의 **인용과 숫자를 사업보고서 원문과 대조**하는 검증기를 만들었습니다. 심사역의 승인을 기다리는 동안 LangGraph 실행 상태를 저장하고, 승인 후 이어서 실행하는 흐름을 구현했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/credit-pulse/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/demo/creditpulse_demo.mp4) |
+| [**말해봄 Mk.2**](https://github.com/SJeongHyeon/malhaebom-mk2) | 면접 코칭 응답이 **정해진 형식을 지키는지 자동으로 검사**하는 평가 도구를 만들었습니다. 응답이 중간에 잘린 원인을 분류하고, 자동 판정이 어긋난 사례를 사람이 검토할 수 있도록 양식을 추가했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/CONTRIBUTIONS.md) |
+| [**보이스가드**](https://github.com/SJeongHyeon/voiceguard) | 보이스피싱 의심 구간을 찾는 동안 사용자가 **진행 상태를 조회하고 분석을 취소**할 수 있도록 FastAPI와 비동기 작업을 연결했습니다. 작업이 끝나면 임시 음성 데이터를 정리하도록 구현했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/voiceguard/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/demo/voiceguard_demo.mp4) |
 
-## 🔧 프로젝트별 상세 기여
+## 개인 프로젝트
 
-팀 프로젝트에서 **제가 직접 만든 부분**만 적었습니다. PR 번호는 비공개 원본의 번호이고, 코드 위치는 공개 사본의 경로입니다.
+### [Policy Desk](https://github.com/SJeongHyeon/policy-desk) · 쇼핑몰 정책 상담 도우미
 
-### CreditPulse · LangGraph 에이전트와 평가
+[서비스에서 직접 사용해 보기](https://sjeonghyeon.github.io/policy-desk/) · [검색 코드](https://github.com/SJeongHyeon/policy-desk/blob/main/search.js) · [검증 기록](https://github.com/SJeongHyeon/policy-desk/blob/main/docs/release-validation.md)
 
-| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
-| :-- | :-- | :-- |
-| **프롬프트 인젝션 방어** (#169) | 질문에 지시문을 숨겨 넣는 공격을 **LLM을 부르지 않는 코드 규칙**으로 막습니다. 전각·제로폭 문자와 비슷하게 생긴 외국 문자를 정규화하고, 문구 단위로 점수를 매겨 **대화 전체의 누적 위험도**를 봅니다(턴마다 0.7배로 줄고, 60 이상이면서 이번 질문에 위험 신호가 있으면 차단하며, 차단된 질문을 표현만 바꿔 다시 보내면 가중). 응답이 나가기 직전에는 키·접속 문자열·시스템 프롬프트 조각이 실려 나가는지 한 번 더 검사합니다. 방어 단위 시험 39건이 공개 사본에서 통과합니다. 공격 차단률 같은 효과 수치는 측정하지 않았습니다. | [`injection_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/injection_guard.py) · [`output_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/output_guard.py) · [`test_injection_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/tests/test_injection_guard.py) · [설계 문서](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/specs/multi-turn-injection-defense.md) |
-| 방어가 만든 부작용 | 작성기 지시문에 인젝션 방어 문장을 더했더니 고정 평가에서 정답 근거 인용이 24건에서 23건으로 줄어(같은 5번 문항, 3회 모두), 그 지시문 문장을 되돌렸습니다. | [EVAL_REPORT.md 4-50·4-51](https://github.com/SJeongHyeon/credit-pulse/blob/main/EVAL_REPORT.md) |
-| **승인 대기와 재개** (#89) | 사람 승인 단계에서 그래프를 멈추고 `thread_id`로 상태를 저장해, 승인 뒤 이어서 실행합니다. | [`build.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/build.py) |
-| **인용 검증기** (#80) | 초안의 인용과 숫자가 실제 근거 청크와 맞는지 검사합니다. | [`verifier.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/verifier.py) |
-| **비관련 질문 거절** (#58, #79) | 공시에 없는 항목이나 보고서에 없는 반기보고서 요청은 지어내지 않고 사유 코드와 함께 거절합니다. | [`refusal.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/refusal.py) |
-| **사용자별 규칙 메모리** (#98, #114) | 심사역이 승인한 규칙을 저장하고, 다음 질문에서 의미가 비슷한 규칙을 불러옵니다. | [`memory.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/memory.py) |
-| **리랭커 측정** (#54) | 리랭커 후보 수와 배치 크기에 따른 지연을 측정했습니다. | [`rerank.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/rag/rerank.py) |
-| **API·가입** (#115, #149) | 심사 건 질의·승인 API와 Gmail 인증코드 회원가입을 구현했습니다. | [`reviews.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/api/reviews.py) · [`auth.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/auth.py) |
-| **거절 시 참고 뉴스** (#203) | 거절할 때 붙이는 참고 뉴스에서 다른 회사 이름이 섞인 결과를 사후 필터로 걸러냅니다. | [`news_search.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/services/news_search.py) |
-| **검색 실험** (#235, #239) | 문서 구조 그래프 검색(기본 꺼짐)과 목차 어휘 번역(미채택)을 평가셋으로 재서 결정했습니다. | [사례 연구](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md) |
-| **평가 지표 계산기** | 정답 근거 인용·오답 근거·과잉 거절·올바른 거절·환각 위험을 **하나의 정확도로 합치지 않고 따로** 보고하는 지표 5개를 계산합니다. | [`evaluation.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/rag/evaluation.py) |
-| **평가셋 질문 작성** | 평가셋 v1의 질문 30건을 썼습니다. 정답 근거 판정은 다른 팀원이 맡아 작성자와 판정자를 나눴습니다. | [`evals/`](https://github.com/SJeongHyeon/credit-pulse/blob/main/evals) |
-| **계정 분리 확인** | 배포 주소에서 계정 2개로 심사 건과 규칙이 서로 보이지 않는지 확인했습니다. | [증거 문서](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/evidence/f3_account_isolation_2026-11-10.md) |
+**“선물받은 상품인데 환불되나요?”**를 입력해 보세요. 선물 교환 규정은 원문으로 보여주고, 규정에 없는 환불 가능 여부는 별도 확인이 필요하다고 안내합니다.
 
-### 말해봄 Mk.2 · 모델 평가와 검증 도구
+React와 TypeScript로 화면을 만들고, 브라우저에서 가상 쇼핑몰 정책 9개를 키워드로 검색하도록 구현했습니다. 한 문의에 여러 정책이 해당하면 각 안내에서 원문으로 이동할 수 있습니다.
 
-| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
-| :-- | :-- | :-- |
-| **구조화 출력 평가 실행기** (#14, #16, #19, #43, #45) | 코칭 응답이 JSON Schema 형식을 지키는지 모델·프롬프트 후보마다 자동 채점합니다. | [`evals/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals) |
-| **출력 절단 분류와 사람 검토 양식** (#156, #158, #160, #161) | 응답이 중간에 잘린 경우를 원인별로 분류하고, 4096-token 출력 계약을 다시 검증했습니다. 자동 판정이 어긋난 사례는 사람이 검토할 양식으로 뽑습니다. | [`evals/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals) |
-| **범용 응답 대 서비스 응답 비교** (#67, #68) | 같은 질문을 범용 모델 응답과 말해봄 응답으로 나란히 비교하는 실행기입니다. | [`generic_vs_malhaebom.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals/generic_vs_malhaebom.py) |
-| **공고 적합성 비교** (#50, #63) | GitHub 근거 기반 공고 적합성 제안과 출력 계약 강제를 구현했습니다. | [`run_github_job_fit_comparison.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals/run_github_job_fit_comparison.py) |
-| **판단 기준·Prompt·Skill** (#65, #84, #85, #86, #110) | 원인 판단을 관찰 신호와 추론으로 나누고, README 근거 추출·공고 요구사항 추출 Skill과 Prompt를 분리했습니다. | [`skills/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/skills) |
-| **Langfuse 관측** (#107, #108) | provider 호출의 시작·종료와 지연 시간 기록을 바로잡았습니다. | [`coaching_observability.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/backend/app/services/coaching_observability.py) |
-| **응답 계약·장애 검증** (#113, #116, #117, #122, #142, #172) | 인증된 Agent 응답 계약, MCP 장애 응답, 코칭 결과의 DB 저장을 검증하는 도구를 추가했습니다. | [`backend/tests/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/backend/tests) |
-| **CI와 재현** (#44, #124, #133, #135, #144, #145) | Product CI에 pytest를 추가하고, 새 복제본의 Docker Compose 실행을 검증했으며, n8n 모의 코칭 워크플로를 만들었습니다. | [`product-ci.yml`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/.github/workflows/product-ci.yml) · [재현 점검](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/docs/evidence/clean-compose-reproduction-20261010.md) |
-| **화면** (#211) | 시작 화면과 라이트·다크 테마 전환을 추가했습니다. 발표용 PPT도 제작했습니다(발표는 담당하지 않음). | [`frontend/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/frontend) |
+검색 전에 기대 정책을 정한 새 문의 20건 중 **15건에서 검색된 정책 목록이 정확히 일치**했습니다. Codex가 작성한 문항으로 평가했으며, ‘지퍼가 고장난’ 등 정책을 찾지 못한 5건도 기록했습니다.
 
-<sub>말해봄의 코드 위치는 PR별 변경 파일을 일일이 대조하지 않고 이름과 역할이 맞는 공개 사본의 경로를 적었습니다.</sub>
+### [TicketPilot](https://github.com/SJeongHyeon/ticketpilot-public) · 예매 시작 알림
 
-### 보이스가드 · FastAPI 백엔드
+Windows에서 예매 시작 시각을 한국 시간으로 설정하면 10분 전, 1분 전, 정각에 알려줍니다. 실제 예매는 사용자가 직접 진행하고, 예약 시각과 클릭 시각의 차이는 로컬 테스트 페이지에서 측정합니다.
 
-| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
-| :-- | :-- | :-- |
-| **API 계약과 공통 오류** (#10~#13) | 백엔드 API 명세를 쓰고, 음성 파일 업로드 검증과 공통 오류 응답을 구현했습니다. | [`backend-api.md`](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/specs/backend-api.md) · [`app/api/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/api) |
-| **비동기 작업과 취소** (#15~#18, #21, #27) | 분석 작업 저장소, 상태 조회, **실행 중인 작업 취소**, 끝난 뒤 임시 음성 데이터 정리를 연결했습니다. | [`app/jobs/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/jobs) |
-| **요청 제어** (#19) | 같은 작업 중복 실행 잠금, 요청 횟수 제한을 넣었고, 접속 IP는 HMAC-SHA256으로 해시해 다룹니다. | [`request_controls.py`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/core/request_controls.py) |
-| **모델 연동** (#33, #34, #35, #37, #39, #43, #44) | KoELECTRA 분류기와 Whisper(LoRA 포함) 음성 인식을 서비스에 연결하고, 음성 바이트 디코딩과 추론 시간 제한을 고쳤습니다. | [`app/analysis/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/analysis) |
-| **분석 파이프라인** (#47, #49, #50, #51, #58) | 6단계 진행 상태를 보여 주고, 전사문 정규화 뒤 청크 단위로 분류하며, 전사와 분류를 큐로 이어 주는 스트리밍 파이프라인을 만들었습니다. | [`app/analysis/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/analysis) |
-| **검증 도구** (#36, #56) | 업로드부터 결과·실패·취소·정리까지의 E2E 시험과, 라벨 데이터로 혼동행렬과 Recall·FPR 등을 계산하는 평가 도구를 추가했습니다. | [E2E 시험](https://github.com/SJeongHyeon/voiceguard/blob/main/tests/api/test_analysis_pipeline_e2e.py) · [`model_evaluation.py`](https://github.com/SJeongHyeon/voiceguard/blob/main/tools/model_evaluation.py) |
-| **컨테이너 설정** (#20) | 컨테이너 실행 구성을 작성했습니다. | [`Dockerfile`](https://github.com/SJeongHyeon/voiceguard/blob/main/Dockerfile) |
-| **ONNX INT8 도입과 롤백** (#57, #62) | 분류기를 ONNX INT8로 바꿨다가 위험 점수가 0.99 이상으로 포화돼 PyTorch로 되돌렸습니다. 원인은 확정하지 못했습니다. | [사례 연구](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/case-studies/onnx-int8-rollback.md) |
-
-팀 모델의 학습과 성능 수치는 팀의 결과이고, 위 표는 제가 맡은 서비스 구현과 검증 부분입니다. 비공개 원본의 PR 번호별 내용은 각 저장소의 `CONTRIBUTIONS.md`에 있습니다.
-
-### MultiHealth · 비공개 2인 프로젝트(진행 중)
-
-AI 건강정보 상담과 맞춤 음식 추천 서비스입니다. 2026-10-14에 시작해 공동개발자와 서로 리뷰하고 승인하는 규칙으로 개발합니다. 저장소가 비공개라 링크는 없고, 코드와 화면은 면접에서 보여 드릴 수 있습니다. 건강 서비스라서 모르면 보류한다는 **안전 경계**를 중심에 두었습니다.
-
-| 기여 | 무엇을 어떻게 했나 | 비공개 저장소의 위치 |
-| :-- | :-- | :-- |
-| **독립 안전 검사 경계** | 상담 결과를 만들기 전에 별도 안전 검사를 거치게 하고, 검토된 의료 규칙이 없으면 "안전하다"고 하지 않고 항상 **검사 불가로 보류**합니다. 검사가 실패해도 통과시키지 않는 실패 폐쇄 방식입니다. | `safety.py` |
-| **의료 RAG의 인용·출처 경계** | 출처와 문서 버전을 저장하고, 안전 검사를 통과한 경우에만 검색합니다. 인용은 허용 목록과 HTTPS 출처로 제한하고, 검색 본문에 섞인 프롬프트 인젝션 문구를 걸러냅니다. | `evidence_search.py` · `rag_content_security.py` |
-| **외부 AI 전송 차단 정책** | 외부 모델로 보내기 전에 이메일·전화번호 같은 직접 식별자를 걸러내고, 허용되지 않은 전송은 막습니다. | `external_ai_egress.py` |
-| **회원 인증·동의·이력** | 가입·이메일 확인·로그인·동의 변경·계정 삭제·비밀번호 재설정을 구현했습니다. 동의한 경우에만 상담 이력을 저장하고, 개별 삭제와 계정 삭제 때 함께 지워집니다. | `member_registration.py` · `member_consents.py` · `member_history.py` |
-| **상담 보고서 PDF** | 검증된 상담 보고서를 입력 시점의 내용에 묶어 한글 PDF로 만듭니다(서버 메모리에서 생성). | `report_pdf_renderer.py` |
-| **식단 추천의 알레르기 제한** | 추천을 만들기 전후에 알레르기 재료를 규칙으로 걸러냅니다(합성 데이터로 검증). | `food_safety.py` |
-
-- **규모**: main 기준 비병합 커밋 290건(공동개발자 94건), 병합 PR 150건(공동개발자 46건), 2026-11-19. 제 커밋은 백엔드(FastAPI)에 모여 있고, 피부 이미지 모델 연구와 PR 자동화는 공동개발자 커밋이 대부분입니다.
-- **검증**: GitHub Actions `Development checks`가 main에서 통과했습니다(2026-11-19, `8aef14b`). 저장소 문서에는 2026-11-11 로컬 실측으로 백엔드 712 통과, 프론트 74 통과, 린트·타입 검사·빌드 통과가 기록돼 있습니다(제가 이번에 다시 실행하지는 않았습니다).
-- **한계**: 데이터는 합성입니다. 실제 의료 자료, 의료진 검토, 임상 안전성, 실제 외부 AI 호출, 브라우저 실사용 시험, 배포는 검증하지 않았습니다. 진단이나 치료를 대신하지 않는 서비스입니다.
-
-### TicketPilot · 개인 프로젝트
-
-Windows에서 예매 시작 시각을 한국 표준시(KST)로 관리하고 알려 주는 작은 데스크톱 도구입니다. 저장소를 만든 날은 2026-10-26이고, 혼자 만들었습니다. [공개 저장소](https://github.com/SJeongHyeon/ticketpilot-public)
-
-| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
-| :-- | :-- | :-- |
-| **화면과 알림** | CustomTkinter 화면에서 달력과 시·분·초로 시작 시각을 고르면 KST 기준 카운트다운이 돌고, 10분 전·1분 전·정각에 알립니다. 설정은 파일에 저장해 다음 실행 때 불러옵니다. | [`app.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/app.py) · [`scheduler.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/scheduler.py) · [`date_time_picker.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/date_time_picker.py) |
-| **실제 사이트는 조작하지 않는 설계** | 실제 예매 사이트에서는 알림만 주고 **사용자가 직접 클릭**합니다. 자동 클릭은 앱이 띄우는 로컬 테스트 페이지에서만 하며, 예정 시각과 실제 클릭 시각의 차이를 밀리초로 기록합니다. | [`local_test_server.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/local_test_server.py) |
-| **입력 검증** | 입력한 주소가 허용된 두 도메인(`nol.yanolja.com`, `ticket.nol.com`)과 그 하위 도메인의 HTTP(S) 주소인지 검사합니다. | [`validators.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/validators.py) |
-| **예약 취소** | 중지하면 카운트다운과 로컬 테스트 예약을 함께 취소하고, 테스트 페이지가 닫혀 있으면 예약을 취소합니다. | [`scheduler.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/scheduler.py) |
-| **시험과 빌드 구성** | `unittest` 시험 파일 9개와, Windows 실행 파일을 만드는 PyInstaller 구성이 있습니다. 빌드는 이번에 다시 실행해 확인하지 않았습니다. | [`tests/`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/tests) · [`build_exe.ps1`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/build_exe.ps1) |
-
-## 📈 Impact · 검증한 결과
+## 📈 팀 프로젝트 검증 결과
 
 아래 수치는 **팀 프로젝트의 측정 결과**이며 개인 기여와 구분합니다. 결과의 조건과 한계를 함께 적었습니다.
 
@@ -114,7 +48,7 @@ Windows에서 예매 시작 시각을 한국 표준시(KST)로 관리하고 알�
 | **보이스가드 · Recall 98.98%** | 팀 모델 평가 499개 샘플. 오탐률 48.84%, 독립 시험셋 확인 전. [측정 근거](https://github.com/SJeongHyeon/voiceguard#실험-결과) |
 
 
-### 🔎 실험에서 내린 결정
+## 🔎 실험 결과로 내린 기술 선택
 
 ### 검색이 한 건 더 성공했는데도 기능을 켜지 않은 이유
 
@@ -125,7 +59,6 @@ Windows에서 예매 시작 시각을 한국 표준시(KST)로 관리하고 알�
 - **미채택 · CreditPulse**: [목차 어휘 번역](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md). 첫 검색 Hit@10 20/23 → 22/23이지만 검색 p50 1.73초 → 4.00초로 사전 한도(+1.5초)를 넘어 미채택했습니다.
 - **승격 보류 · 말해봄**: [Prompt v5 후보](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/docs/case-studies/prompt-v4-v5-candidate.md). 비용은 약 13.3% 줄었지만 종합 자동 통과가 22/30 → 20/30으로 줄어 승격을 보류했습니다.
 - **임시 롤백 · 보이스가드**: [ONNX INT8 분류기](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/case-studies/onnx-int8-rollback.md). 점수가 0.99 이상으로 포화되는 현상이 관찰돼 PyTorch로 되돌렸고, 원인은 확정하지 못했으며 비교 결과 기록도 없습니다.
-
 
 ## 🛠️ 기술 스택
 
@@ -196,8 +129,102 @@ Windows에서 예매 시작 시각을 한국 표준시(KST)로 관리하고 알�
 - **한계를 먼저 적습니다.** 표의 수치마다 표본 수, 조건, 사람 평가 여부를 함께 적었습니다.
 - **재현할 수 있게 둡니다.** 세 저장소 모두 API 키 없이 돌리는 시험 결과와 명령을 README에 남겼습니다. CreditPulse와 말해봄은 GitHub Actions에서도 통과했고(2026-11-19 수동 실행), 보이스가드는 CI가 없어 시험 4건 실패의 원인을 기록했습니다.
 
+## 🔧 프로젝트별 상세 기여
 
+팀 프로젝트와 개인 프로젝트에서 제가 맡은 작업을 정리했습니다. PR 번호는 비공개 원본을, 코드 링크는 공개 사본을 가리킵니다.
 
+<details>
+<summary><b>CreditPulse · LangGraph 에이전트와 평가</b></summary>
+
+| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
+| :-- | :-- | :-- |
+| **프롬프트 인젝션 방어** (#169) | 질문에 지시문을 숨겨 넣는 공격을 **LLM을 부르지 않는 코드 규칙**으로 막습니다. 전각·제로폭 문자와 비슷하게 생긴 외국 문자를 정규화하고, 문구 단위로 점수를 매겨 **대화 전체의 누적 위험도**를 봅니다(턴마다 0.7배로 줄고, 60 이상이면서 이번 질문에 위험 신호가 있으면 차단하며, 차단된 질문을 표현만 바꿔 다시 보내면 가중). 응답이 나가기 직전에는 키·접속 문자열·시스템 프롬프트 조각이 실려 나가는지 한 번 더 검사합니다. 방어 단위 시험 39건이 공개 사본에서 통과합니다. 공격 차단률 같은 효과 수치는 측정하지 않았습니다. | [`injection_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/injection_guard.py) · [`output_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/output_guard.py) · [`test_injection_guard.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/tests/test_injection_guard.py) · [설계 문서](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/specs/multi-turn-injection-defense.md) |
+| 방어가 만든 부작용 | 작성기 지시문에 인젝션 방어 문장을 더했더니 고정 평가에서 정답 근거 인용이 24건에서 23건으로 줄어(같은 5번 문항, 3회 모두), 그 지시문 문장을 되돌렸습니다. | [EVAL_REPORT.md 4-50·4-51](https://github.com/SJeongHyeon/credit-pulse/blob/main/EVAL_REPORT.md) |
+| **승인 대기와 재개** (#89) | 사람 승인 단계에서 그래프를 멈추고 `thread_id`로 상태를 저장해, 승인 뒤 이어서 실행합니다. | [`build.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/build.py) |
+| **인용 검증기** (#80) | 초안의 인용과 숫자가 실제 근거 청크와 맞는지 검사합니다. | [`verifier.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/verifier.py) |
+| **비관련 질문 거절** (#58, #79) | 공시에 없는 항목이나 보고서에 없는 반기보고서 요청은 지어내지 않고 사유 코드와 함께 거절합니다. | [`refusal.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/refusal.py) |
+| **사용자별 규칙 메모리** (#98, #114) | 심사역이 승인한 규칙을 저장하고, 다음 질문에서 의미가 비슷한 규칙을 불러옵니다. | [`memory.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/memory.py) |
+| **리랭커 측정** (#54) | 리랭커 후보 수와 배치 크기에 따른 지연을 측정했습니다. | [`rerank.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/rag/rerank.py) |
+| **API·가입** (#115, #149) | 심사 건 질의·승인 API와 Gmail 인증코드 회원가입을 구현했습니다. | [`reviews.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/api/reviews.py) · [`auth.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/auth.py) |
+| **거절 시 참고 뉴스** (#203) | 거절할 때 붙이는 참고 뉴스에서 다른 회사 이름이 섞인 결과를 사후 필터로 걸러냅니다. | [`news_search.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/services/news_search.py) |
+| **검색 실험** (#235, #239) | 문서 구조 그래프 검색(기본 꺼짐)과 목차 어휘 번역(미채택)을 평가셋으로 재서 결정했습니다. | [사례 연구](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md) |
+| **평가 지표 계산기** | 정답 근거 인용·오답 근거·과잉 거절·올바른 거절·환각 위험을 **하나의 정확도로 합치지 않고 따로** 보고하는 지표 5개를 계산합니다. | [`evaluation.py`](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/rag/evaluation.py) |
+| **평가셋 질문 작성** | 평가셋 v1의 질문 30건을 썼습니다. 정답 근거 판정은 다른 팀원이 맡아 작성자와 판정자를 나눴습니다. | [`evals/`](https://github.com/SJeongHyeon/credit-pulse/blob/main/evals) |
+| **계정 분리 확인** | 배포 주소에서 계정 2개로 심사 건과 규칙이 서로 보이지 않는지 확인했습니다. | [증거 문서](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/evidence/f3_account_isolation_2026-11-10.md) |
+
+</details>
+
+<details>
+<summary><b>말해봄 Mk.2 · 모델 평가와 검증 도구</b></summary>
+
+| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
+| :-- | :-- | :-- |
+| **구조화 출력 평가 실행기** (#14, #16, #19, #43, #45) | 코칭 응답이 JSON Schema 형식을 지키는지 모델·프롬프트 후보마다 자동 채점합니다. | [`evals/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals) |
+| **출력 절단 분류와 사람 검토 양식** (#156, #158, #160, #161) | 응답이 중간에 잘린 경우를 원인별로 분류하고, 4096-token 출력 계약을 다시 검증했습니다. 자동 판정이 어긋난 사례는 사람이 검토할 양식으로 뽑습니다. | [`evals/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals) |
+| **범용 응답 대 서비스 응답 비교** (#67, #68) | 같은 질문을 범용 모델 응답과 말해봄 응답으로 나란히 비교하는 실행기입니다. | [`generic_vs_malhaebom.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals/generic_vs_malhaebom.py) |
+| **공고 적합성 비교** (#50, #63) | GitHub 근거 기반 공고 적합성 제안과 출력 계약 강제를 구현했습니다. | [`run_github_job_fit_comparison.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/evals/run_github_job_fit_comparison.py) |
+| **판단 기준·Prompt·Skill** (#65, #84, #85, #86, #110) | 원인 판단을 관찰 신호와 추론으로 나누고, README 근거 추출·공고 요구사항 추출 Skill과 Prompt를 분리했습니다. | [`skills/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/skills) |
+| **Langfuse 관측** (#107, #108) | provider 호출의 시작·종료와 지연 시간 기록을 바로잡았습니다. | [`coaching_observability.py`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/backend/app/services/coaching_observability.py) |
+| **응답 계약·장애 검증** (#113, #116, #117, #122, #142, #172) | 인증된 Agent 응답 계약, MCP 장애 응답, 코칭 결과의 DB 저장을 검증하는 도구를 추가했습니다. | [`backend/tests/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/backend/tests) |
+| **CI와 재현** (#44, #124, #133, #135, #144, #145) | Product CI에 pytest를 추가하고, 새 복제본의 Docker Compose 실행을 검증했으며, n8n 모의 코칭 워크플로를 만들었습니다. | [`product-ci.yml`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/.github/workflows/product-ci.yml) · [재현 점검](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/docs/evidence/clean-compose-reproduction-20261010.md) |
+| **화면** (#211) | 시작 화면과 라이트·다크 테마 전환을 추가했습니다. 발표용 PPT도 제작했습니다(발표는 담당하지 않음). | [`frontend/`](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/frontend) |
+
+<sub>말해봄의 코드 위치는 PR별 변경 파일을 일일이 대조하지 않고 이름과 역할이 맞는 공개 사본의 경로를 적었습니다.</sub>
+
+</details>
+
+<details>
+<summary><b>보이스가드 · FastAPI 백엔드</b></summary>
+
+| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
+| :-- | :-- | :-- |
+| **API 계약과 공통 오류** (#10~#13) | 백엔드 API 명세를 쓰고, 음성 파일 업로드 검증과 공통 오류 응답을 구현했습니다. | [`backend-api.md`](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/specs/backend-api.md) · [`app/api/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/api) |
+| **비동기 작업과 취소** (#15~#18, #21, #27) | 분석 작업 저장소, 상태 조회, **실행 중인 작업 취소**, 끝난 뒤 임시 음성 데이터 정리를 연결했습니다. | [`app/jobs/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/jobs) |
+| **요청 제어** (#19) | 같은 작업 중복 실행 잠금, 요청 횟수 제한을 넣었고, 접속 IP는 HMAC-SHA256으로 해시해 다룹니다. | [`request_controls.py`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/core/request_controls.py) |
+| **모델 연동** (#33, #34, #35, #37, #39, #43, #44) | KoELECTRA 분류기와 Whisper(LoRA 포함) 음성 인식을 서비스에 연결하고, 음성 바이트 디코딩과 추론 시간 제한을 고쳤습니다. | [`app/analysis/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/analysis) |
+| **분석 파이프라인** (#47, #49, #50, #51, #58) | 6단계 진행 상태를 보여 주고, 전사문 정규화 뒤 청크 단위로 분류하며, 전사와 분류를 큐로 이어 주는 스트리밍 파이프라인을 만들었습니다. | [`app/analysis/`](https://github.com/SJeongHyeon/voiceguard/blob/main/app/analysis) |
+| **검증 도구** (#36, #56) | 업로드부터 결과·실패·취소·정리까지의 E2E 시험과, 라벨 데이터로 혼동행렬과 Recall·FPR 등을 계산하는 평가 도구를 추가했습니다. | [E2E 시험](https://github.com/SJeongHyeon/voiceguard/blob/main/tests/api/test_analysis_pipeline_e2e.py) · [`model_evaluation.py`](https://github.com/SJeongHyeon/voiceguard/blob/main/tools/model_evaluation.py) |
+| **컨테이너 설정** (#20) | 컨테이너 실행 구성을 작성했습니다. | [`Dockerfile`](https://github.com/SJeongHyeon/voiceguard/blob/main/Dockerfile) |
+| **ONNX INT8 도입과 롤백** (#57, #62) | 분류기를 ONNX INT8로 바꿨다가 위험 점수가 0.99 이상으로 포화돼 PyTorch로 되돌렸습니다. 원인은 확정하지 못했습니다. | [사례 연구](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/case-studies/onnx-int8-rollback.md) |
+
+팀 모델의 학습과 성능 수치는 팀의 결과이고, 위 표는 제가 맡은 서비스 구현과 검증 부분입니다. 비공개 원본의 PR 번호별 내용은 각 저장소의 `CONTRIBUTIONS.md`에 있습니다.
+
+</details>
+
+<details>
+<summary><b>MultiHealth · 비공개 2인 프로젝트(진행 중)</b></summary>
+
+AI 건강정보 상담과 맞춤 음식 추천 서비스입니다. 2026-10-14에 시작해 공동개발자와 서로 리뷰하고 승인하는 규칙으로 개발합니다. 저장소가 비공개라 링크는 없고, 코드와 화면은 면접에서 보여 드릴 수 있습니다. 건강 서비스라서 모르면 보류한다는 **안전 경계**를 중심에 두었습니다.
+
+| 기여 | 무엇을 어떻게 했나 | 비공개 저장소의 위치 |
+| :-- | :-- | :-- |
+| **독립 안전 검사 경계** | 상담 결과를 만들기 전에 별도 안전 검사를 거치게 하고, 검토된 의료 규칙이 없으면 "안전하다"고 하지 않고 항상 **검사 불가로 보류**합니다. 검사가 실패해도 통과시키지 않는 실패 폐쇄 방식입니다. | `safety.py` |
+| **의료 RAG의 인용·출처 경계** | 출처와 문서 버전을 저장하고, 안전 검사를 통과한 경우에만 검색합니다. 인용은 허용 목록과 HTTPS 출처로 제한하고, 검색 본문에 섞인 프롬프트 인젝션 문구를 걸러냅니다. | `evidence_search.py` · `rag_content_security.py` |
+| **외부 AI 전송 차단 정책** | 외부 모델로 보내기 전에 이메일·전화번호 같은 직접 식별자를 걸러내고, 허용되지 않은 전송은 막습니다. | `external_ai_egress.py` |
+| **회원 인증·동의·이력** | 가입·이메일 확인·로그인·동의 변경·계정 삭제·비밀번호 재설정을 구현했습니다. 동의한 경우에만 상담 이력을 저장하고, 개별 삭제와 계정 삭제 때 함께 지워집니다. | `member_registration.py` · `member_consents.py` · `member_history.py` |
+| **상담 보고서 PDF** | 검증된 상담 보고서를 입력 시점의 내용에 묶어 한글 PDF로 만듭니다(서버 메모리에서 생성). | `report_pdf_renderer.py` |
+| **식단 추천의 알레르기 제한** | 추천을 만들기 전후에 알레르기 재료를 규칙으로 걸러냅니다(합성 데이터로 검증). | `food_safety.py` |
+
+- **규모**: main 기준 비병합 커밋 290건(공동개발자 94건), 병합 PR 150건(공동개발자 46건), 2026-11-19. 제 커밋은 백엔드(FastAPI)에 모여 있고, 피부 이미지 모델 연구와 PR 자동화는 공동개발자 커밋이 대부분입니다.
+- **검증**: GitHub Actions `Development checks`가 main에서 통과했습니다(2026-11-19, `8aef14b`). 저장소 문서에는 2026-11-11 로컬 실측으로 백엔드 712 통과, 프론트 74 통과, 린트·타입 검사·빌드 통과가 기록돼 있습니다(제가 이번에 다시 실행하지는 않았습니다).
+- **한계**: 데이터는 합성입니다. 실제 의료 자료, 의료진 검토, 임상 안전성, 실제 외부 AI 호출, 브라우저 실사용 시험, 배포는 검증하지 않았습니다. 진단이나 치료를 대신하지 않는 서비스입니다.
+
+</details>
+
+<details>
+<summary><b>TicketPilot · 개인 프로젝트</b></summary>
+
+Windows에서 예매 시작 시각을 한국 표준시(KST)로 관리하고 알려 주는 작은 데스크톱 도구입니다. 저장소를 만든 날은 2026-10-26이고, 혼자 만들었습니다. [공개 저장소](https://github.com/SJeongHyeon/ticketpilot-public)
+
+| 기여 | 무엇을 어떻게 했나 | 확인할 곳 |
+| :-- | :-- | :-- |
+| **화면과 알림** | CustomTkinter 화면에서 달력과 시·분·초로 시작 시각을 고르면 KST 기준 카운트다운이 돌고, 10분 전·1분 전·정각에 알립니다. 설정은 파일에 저장해 다음 실행 때 불러옵니다. | [`app.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/app.py) · [`scheduler.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/scheduler.py) · [`date_time_picker.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/date_time_picker.py) |
+| **실제 사이트는 조작하지 않는 설계** | 실제 예매 사이트에서는 알림만 주고 **사용자가 직접 클릭**합니다. 자동 클릭은 앱이 띄우는 로컬 테스트 페이지에서만 하며, 예정 시각과 실제 클릭 시각의 차이를 밀리초로 기록합니다. | [`local_test_server.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/local_test_server.py) |
+| **입력 검증** | 입력한 주소가 허용된 두 도메인(`nol.yanolja.com`, `ticket.nol.com`)과 그 하위 도메인의 HTTP(S) 주소인지 검사합니다. | [`validators.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/validators.py) |
+| **예약 취소** | 중지하면 카운트다운과 로컬 테스트 예약을 함께 취소하고, 테스트 페이지가 닫혀 있으면 예약을 취소합니다. | [`scheduler.py`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/scheduler.py) |
+| **시험과 빌드 구성** | `unittest` 시험 파일 9개와, Windows 실행 파일을 만드는 PyInstaller 구성이 있습니다. 빌드는 이번에 다시 실행해 확인하지 않았습니다. | [`tests/`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/tests) · [`build_exe.ps1`](https://github.com/SJeongHyeon/ticketpilot-public/blob/main/build_exe.ps1) |
+
+</details>
 
 <details>
 <summary>프로젝트별 시연 및 기여 집계 기준</summary>
