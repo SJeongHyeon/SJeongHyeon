@@ -9,7 +9,7 @@
   <img alt="Focus: AI Agent" src="assets/contact-Focus.svg">
 </p>
 
-AI 에이전트를 개발하는 **서정현**입니다. 답변에 인용한 근거가 맞는지, 자동 평가가 놓친 오류는 무엇인지 확인합니다. 사용자가 실행 중인 작업을 멈추거나 검토 후 이어갈 수 있는 기능도 만듭니다.
+AI 에이전트를 개발하는 **서정현**입니다. CreditPulse에서 심사 초안의 인용과 수치를 검색한 사업보고서 구절과 대조하는 검증기를 만들었습니다. 심사역이 검토하는 동안 실행 상태를 저장하고, 승인 후 이어서 실행하는 흐름도 구현했습니다. [근거를 찾은 질문이 두 건 늘었는데도 새 검색 방식을 채택하지 않은 이유](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md)를 실험 기록에 담았습니다.
 
 ## 🗂️ 대표 팀 프로젝트
 
@@ -17,7 +17,7 @@ AI Human 7기(2026.06–2026.11)에서 팀으로 만든 서비스와 제가 맡�
 
 | 프로젝트 | 제가 해결한 문제 |
 | :-- | :-- |
-| [**CreditPulse**](https://github.com/SJeongHyeon/credit-pulse) | 기업여신 심사 초안의 **인용과 숫자를 사업보고서 원문과 대조**하는 검증기를 만들었습니다. 심사역의 승인을 기다리는 동안 LangGraph 실행 상태를 저장하고, 승인 후 이어서 실행하는 흐름을 구현했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/credit-pulse/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/demo/creditpulse_demo.mp4) |
+| [**CreditPulse**](https://github.com/SJeongHyeon/credit-pulse) | 기업여신 심사 초안을 작성하는 LangGraph 에이전트에서 **승인 대기와 재개**의 초기 흐름을 구현했습니다. 평가 도구에서는 근거가 있는 질문에 올바른 자료를 인용했는지, 근거가 없는 질문에 답변을 거절했는지 따로 측정했습니다.<br>[검증 코드](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/verifier.py) · [승인 흐름](https://github.com/SJeongHyeon/credit-pulse/blob/main/backend/graph/build.py) · [기여 근거](https://github.com/SJeongHyeon/credit-pulse/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/demo/creditpulse_demo.mp4) |
 | [**말해봄 Mk.2**](https://github.com/SJeongHyeon/malhaebom-mk2) | 면접 코칭 응답이 **정해진 형식을 지키는지 자동으로 검사**하는 평가 도구를 만들었습니다. 응답이 중간에 잘린 원인을 분류하고, 자동 판정이 어긋난 사례를 사람이 검토할 수 있도록 양식을 추가했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/CONTRIBUTIONS.md) |
 | [**보이스가드**](https://github.com/SJeongHyeon/voiceguard) | 보이스피싱 의심 구간을 찾는 동안 사용자가 **진행 상태를 조회하고 분석을 취소**할 수 있도록 FastAPI와 비동기 작업을 연결했습니다. 작업이 끝나면 임시 음성 데이터를 정리하도록 구현했습니다.<br>[기여 근거](https://github.com/SJeongHyeon/voiceguard/blob/main/CONTRIBUTIONS.md) · [시연](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/demo/voiceguard_demo.mp4) |
 
@@ -27,11 +27,11 @@ AI Human 7기(2026.06–2026.11)에서 팀으로 만든 서비스와 제가 맡�
 
 [서비스에서 직접 사용해 보기](https://sjeonghyeon.github.io/policy-desk/) · [검색 코드](https://github.com/SJeongHyeon/policy-desk/blob/main/search.js) · [검증 기록](https://github.com/SJeongHyeon/policy-desk/blob/main/docs/release-validation.md)
 
-**“선물받은 상품인데 환불되나요?”**를 입력해 보세요. 선물 교환 규정은 원문으로 보여주고, 규정에 없는 환불 가능 여부는 별도 확인이 필요하다고 안내합니다.
+“**선물 받은 상품인데 환불되나요?**”라고 입력해 보세요. 선물 교환 규정은 원문으로 보여주고, 규정에 없는 환불 가능 여부는 별도 확인이 필요하다고 안내합니다.
 
 React와 TypeScript로 화면을 만들고, 브라우저에서 가상 쇼핑몰 정책 9개를 키워드로 검색하도록 구현했습니다. 한 문의에 여러 정책이 해당하면 각 안내에서 원문으로 이동할 수 있습니다.
 
-검색 전에 기대 정책을 정한 새 문의 20건 중 **15건에서 검색된 정책 목록이 정확히 일치**했습니다. Codex가 작성한 문항으로 평가했으며, ‘지퍼가 고장난’ 등 정책을 찾지 못한 5건도 기록했습니다.
+Codex가 작성한 문의 20건의 기대 정책을 검색 전에 정하고 한 번 평가했습니다. **15건은 기대한 정책과 검색 결과가 모두 일치**했습니다. 나머지 5건에서는 ‘지퍼가 고장난’ 같은 표현을 해당 정책에 연결하지 못했습니다.
 
 ### [TicketPilot](https://github.com/SJeongHyeon/ticketpilot-public) · 예매 시작 알림
 
@@ -39,24 +39,24 @@ Windows에서 예매 시작 시각을 한국 시간으로 설정하면 10분 전
 
 ## 📈 팀 프로젝트 검증 결과
 
-아래 수치는 **팀 프로젝트의 측정 결과**이며 개인 기여와 구분합니다. 결과의 조건과 한계를 함께 적었습니다.
+팀이 측정한 결과입니다. 각 평가에서 무엇을 통과했고 어디에서 실패했는지 함께 적었습니다.
 
 | 확인한 결과 | 범위와 해석 |
 | :-- | :-- |
-| **CreditPulse · 정답 근거 인용 23/25, 오답 근거 0/25** | 동결 v2 관련 25문항, 1회 실행. 답변 숫자까지 정확하다는 뜻은 아닙니다. [측정 근거](https://github.com/SJeongHyeon/credit-pulse#측정-결과) |
-| **말해봄 · 출력 형식 90/90** | 합성 입력 30건 × 3회 자동 평가. 종합 통과 57/90이며 최신 운영 구성의 사람 평가는 없습니다. [측정 근거](https://github.com/SJeongHyeon/malhaebom-mk2#측정-결과) |
-| **보이스가드 · Recall 98.98%** | 팀 모델 평가 499개 샘플. 오탐률 48.84%, 독립 시험셋 확인 전. [측정 근거](https://github.com/SJeongHyeon/voiceguard#실험-결과) |
+| **CreditPulse · 근거 인용 23/25, 올바른 거절 24/25** | 반복 사용한 평가 문항으로 설정을 비교한 결과입니다. 한 번의 실행에서 관련 질문 25건 중 23건에 정답 근거를 인용했고 오답 근거 인용은 0건이었습니다. 별도의 비관련 질문 25건 중 24건은 올바르게 거절했습니다. [측정 근거](https://github.com/SJeongHyeon/credit-pulse#측정-결과) |
+| **말해봄 · 형식 통과 90/90, 종합 통과 57/90** | 2026년 10월 6일 당시 구성에서 합성 입력 30건을 3회씩 자동 평가했습니다. 응답 형식은 모두 맞았지만 근거와 질문 대상 등을 함께 검사하면 33건이 탈락했습니다. [측정 근거](https://github.com/SJeongHyeon/malhaebom-mk2#측정-결과) |
+| **보이스가드 · 재현율 98.98%, 오탐률 48.84%** | 통화 전사문 499건에서 보이스피싱 196건 중 194건을 탐지했지만 정상 통화 303건 중 148건도 의심 통화로 분류했습니다. 독립 시험 데이터인지는 확인되지 않았습니다. [측정 근거](https://github.com/SJeongHyeon/voiceguard#실험-결과) |
 
 
 ## 🔎 실험 결과로 내린 기술 선택
 
-### 검색이 한 건 더 성공했는데도 기능을 켜지 않은 이유
+### CreditPulse에서 그래프 검색을 기본으로 켜지 않은 이유
 
-문서 그래프를 추가하자 일상어 질문 23개 중 상위 10개 검색 결과에서 근거를 찾은 질문이 **19개에서 20개**로 늘었습니다. 그런데 별도의 고정 평가 50문항에서는 정답 근거를 인용한 응답이 24건에서 23건으로 줄고, 오답 근거 인용이 0건에서 1건으로 늘었습니다. 각 설정을 한 번씩 비교한 결과를 보고 그래프 검색을 기본값에서 꺼 두었습니다. [실험 기록](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/evidence/graph_retrieval_2026-11-13.md)
+문서 그래프를 추가하자 일상어 질문 23개 중 상위 10개 검색 결과에서 근거를 찾은 질문이 **19개에서 20개**로 늘었습니다. 그런데 별도의 고정 평가 50문항 중 관련 질문 25건에서는 정답 근거를 인용한 응답이 24건에서 23건으로 줄고, 오답 근거 인용이 0건에서 1건으로 늘었습니다. 각 설정을 한 번씩 비교한 결과를 보고 그래프 검색을 기본값에서 꺼 두었습니다. [실험 기록](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/evidence/graph_retrieval_2026-11-13.md)
 
 ### 채택하지 않은 실험과 실패 사례
 
-- **미채택 · CreditPulse**: [목차 어휘 번역](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md). 첫 검색 Hit@10 20/23 → 22/23이지만 검색 p50 1.73초 → 4.00초로 사전 한도(+1.5초)를 넘어 미채택했습니다.
+- **CreditPulse**에서 [보고서 목차에 맞춰 질문을 바꾸는 방식](https://github.com/SJeongHyeon/credit-pulse/blob/main/docs/case-studies/term-bridge-rejected.md)을 그래프 검색에 추가했습니다. AI가 작성한 일상어 질문 23개로 한 번 비교했을 때, 첫 검색 상위 10개 결과에 근거가 포함된 질문은 20개에서 22개로 늘었습니다. 검색 시간 중앙값도 1.73초에서 4.00초로 늘어 사전에 정한 증가 한도 1.5초를 넘겼습니다. 이 방식은 채택하지 않았습니다.
 - **승격 보류 · 말해봄**: [Prompt v5 후보](https://github.com/SJeongHyeon/malhaebom-mk2/blob/main/docs/case-studies/prompt-v4-v5-candidate.md). 비용은 약 13.3% 줄었지만 종합 자동 통과가 22/30 → 20/30으로 줄어 승격을 보류했습니다.
 - **임시 롤백 · 보이스가드**: [ONNX INT8 분류기](https://github.com/SJeongHyeon/voiceguard/blob/main/docs/case-studies/onnx-int8-rollback.md). 점수가 0.99 이상으로 포화되는 현상이 관찰돼 PyTorch로 되돌렸고, 원인은 확정하지 못했으며 비교 결과 기록도 없습니다.
 
