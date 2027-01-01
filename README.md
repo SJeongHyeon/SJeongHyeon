@@ -23,6 +23,12 @@ AI Human 7기(2026.06–2026.11)에서 팀으로 만든 서비스와 제가 맡�
 
 ## 개인 프로젝트
 
+### [SupplyGuard](https://github.com/SJeongHyeon/supplyguard) · 수액세트 부품 납기 변경 시뮬레이터
+
+[데모에서 직접 계산해 보기](https://sjeonghyeon.github.io/supplyguard/) · [계산 로직](https://github.com/SJeongHyeon/supplyguard/blob/main/src/engine.js) · [테스트](https://github.com/SJeongHyeon/supplyguard/blob/main/tests/engine.test.js)
+
+**부품 2,500개의 납기가 밀리면 몇 개를 먼저 확보해야 할까요?** 가상 발주 사례에서 첫 작업 전 입고 검사를 통과하면 500개, 검사가 지연되면 2,000개가 부족합니다. 협력사 메일을 규칙 기반으로 읽어 발주서와 대조하고, 수량이 맞지 않으면 계산을 보류합니다. 외부 AI 호출 없이 브라우저에서 실행됩니다.
+
 ### [Policy Desk](https://github.com/SJeongHyeon/policy-desk) · 쇼핑몰 정책 상담 도우미
 
 [서비스에서 직접 사용해 보기](https://sjeonghyeon.github.io/policy-desk/) · [검색 코드](https://github.com/SJeongHyeon/policy-desk/blob/main/search.js) · [검증 기록](https://github.com/SJeongHyeon/policy-desk/blob/main/docs/release-validation.md)
